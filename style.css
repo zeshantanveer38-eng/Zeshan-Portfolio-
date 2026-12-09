@@ -196,6 +196,55 @@ nav a:hover {
     background-color: white;
 }
 
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 16px;
+    }
+
+    #home {
+        padding: 50px 10px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home h2 {
+        font-size: 22px;
+    }
+
+    #about,
+    #contact {
+        padding: 35px 15px;
+    }
+
+    .skill {
+        padding: 18px 25px;
+        font-size: 17px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
 
 
 
