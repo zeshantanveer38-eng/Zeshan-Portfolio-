@@ -120,5 +120,48 @@ nav a:hover {
     color: #121212;
     }
     
+#projects {
+    padding: 60px 20px;
+    margin: 40px auto;
+}
+
+#projects h2 {
+    color: #00bfff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 12px;
+    border: 1px solid #333333;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #00bfff;
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #00bfff;
+    font-size: 22px;
+}
+
+.project-card p {
+    color: #cccccc;
+    line-height: 1.6;
+    }
+
 
 
