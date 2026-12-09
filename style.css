@@ -277,6 +277,36 @@ footer p {
     color: white;
     }
     
+/* PROFILE PICTURE */
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00bfff;
+    margin-bottom: 25px;
+    box-shadow: 0 0 20px rgba(0, 191, 255, 0.3);
+}
+
+/* SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* HOME BUTTON HOVER EFFECT */
+
+#home a {
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background-color: white;
+    color: #121212;
+    transform: translateY(-3px);
+        }
+
 
 
 
