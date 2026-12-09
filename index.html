@@ -1,184 +1,219 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Zeshan Tanveer - Beginner Web Developer, Graphic Designer and Video Editor.">
     <title>Zeshan Tanveer | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    <!-- NAVIGATION BAR -->
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Zeshan<span>.</span></a>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
 
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- HOME SECTION -->
+    <main>
 
-    <section id="home">
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-        <img src="profile.jpg"
-             alt="Zeshan Tanveer"
-             class="profile-pic">
+                <h1>Hi, I'm <span>Zeshan Tanveer</span></h1>
 
-        <h1>Hi, I'm Zeshan Tanveer</h1>
-
-        <h2>Future Web Developer</h2>
-
-        <p>
-            Welcome to my personal portfolio.
-            I am learning web development and
-            building amazing websites.
-        </p>
-
-        <a href="#contact">Contact Me</a>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <p>
-            Hello! I am Zeshan Tanveer.
-
-            I am passionate about technology
-            and learning web development.
-
-            My goal is to become a professional
-            web developer.
-        </p>
-
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-
-    <section id="skills">
-
-        <h2>My Skills</h2>
-
-        <div class="skill-container">
-
-            <div class="skill">HTML</div>
-
-            <div class="skill">CSS</div>
-
-            <div class="skill">JavaScript</div>
-
-            <div class="skill">Web Design</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-
-    <section id="projects">
-
-        <h2>My Projects</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <h3>My Portfolio</h3>
+                <h2>Beginner Web Developer</h2>
 
                 <p>
-                    My first personal portfolio website.
+                    I create creative digital designs, engaging videos
+                    and modern websites. I am always learning and
+                    improving my skills.
                 </p>
 
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Contact Me</a>
+                    <a href="#projects" class="btn btn-outline">
+                        View Projects
+                    </a>
+                </div>
             </div>
 
+            <div class="hero-image">
+                <div class="profile-placeholder">ZT</div>
+            </div>
+        </section>
 
-            <div class="project-card">
+        <!-- About -->
+        <section id="about" class="section">
+            <h2 class="section-title">About <span>Me</span></h2>
 
-                <h3>Website Design</h3>
-
+            <div class="about-content">
                 <p>
-                    A modern website design project.
+                    My name is Zeshan Tanveer. I am a BS Mathematics
+                    student from Pakistan and a beginner web developer.
+
+                    I am a student learning web development and
+                    building modern websites.
+
+                    Along with web development, I have an interest
+                    in graphic design, video editing and AI-generated
+                    videos. I enjoy learning new technologies and
+                    creating creative digital content.
                 </p>
 
+                <div class="education-box">
+                    <h3>Education</h3>
+                    <p>BS Mathematics</p>
+                </div>
+
+                <div class="education-box">
+                    <h3>Location</h3>
+                    <p>Pakistan</p>
+                </div>
             </div>
+        </section>
 
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <h2 class="section-title">My <span>Skills</span></h2>
 
-            <div class="project-card">
+            <p class="section-description">
+                Creative services and skills I am developing.
+            </p>
 
-                <h3>HTML Practice</h3>
+            <div class="skills-container">
 
-                <p>
-                    My HTML learning projects.
-                </p>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Poster Design</h3>
+                    <p>Creative and attractive posters.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">📄</div>
+                    <h3>Flyer Design</h3>
+                    <p>Promotional and informative flyers.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🖼️</div>
+                    <h3>Thumbnails</h3>
+                    <p>Eye-catching video thumbnails.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">✨</div>
+                    <h3>Logo Design</h3>
+                    <p>Creative logo concepts and designs.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🎬</div>
+                    <h3>Video Editing</h3>
+                    <p>Editing and creating engaging videos.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🤖</div>
+                    <h3>AI Videos</h3>
+                    <p>Creative AI-assisted video content.</p>
+                </div>
 
             </div>
+        </section>
 
-        </div>
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My <span>Projects</span></h2>
 
-    </section>
+            <div class="projects-container">
 
+                <div class="project-card">
+                    <div class="project-icon">💻</div>
+                    <h3>My Portfolio Website</h3>
+                    <p>
+                        A personal portfolio website built using
+                        HTML, CSS and JavaScript to showcase my
+                        skills, education and creative work.
+                    </p>
+                    <span class="project-tag">
+                        HTML | CSS | JavaScript
+                    </span>
+                </div>
 
-    <!-- CONTACT SECTION -->
+            </div>
+        </section>
 
-    <section id="contact">
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact <span>Me</span></h2>
 
-        <h2>Contact Me</h2>
+            <p class="section-description">
+                Have a question or want to connect? Feel free to contact me.
+            </p>
 
-        <p>
-            Do you have a project or an opportunity?
-            Feel free to contact me.
-        </p>
+            <div class="contact-container">
 
-        <a href="mailto:your-email@example.com">
-            Send Me an Email
-        </a>
+                <a href="mailto:zeshantanveer38@gmail.com"
+                   class="contact-card">
+                    <span>✉️</span>
+                    <h3>Email</h3>
+                    <p>zeshantanveer38@gmail.com</p>
+                </a>
 
-    </section>
+                <a href="https://github.com/zeshantanveer38-eng"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-card">
+                    <span>💻</span>
+                    <h3>GitHub</h3>
+                    <p>Visit my GitHub profile</p>
+                </a>
 
+                <a href="https://www.linkedin.com/in/zeshan-tanveer-860470286?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-card">
+                    <span>🔗</span>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </a>
 
-    <!-- FOOTER SECTION -->
+            </div>
+        </section>
 
+    </main>
+
+    <!-- Footer -->
     <footer>
-
         <p>
-            © <span id="year"></span>
-            Zeshan Tanveer. All Rights Reserved.
+            © <span id="year"></span> Zeshan Tanveer.
+            All Rights Reserved.
         </p>
-
-        <div class="social-links">
-
-            <a href="https://github.com/zeshantanveer38-eng"
-               target="_blank">
-                GitHub
-            </a>
-
-        </div>
-
+        <p>Designed with passion.</p>
     </footer>
-
-
-    <!-- JAVASCRIPT FILE -->
 
     <script src="script.js"></script>
 
 </body>
-
 </html>
+
 
