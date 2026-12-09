@@ -245,6 +245,38 @@ nav a:hover {
 
 }
 
+/* FOOTER SECTION */
+
+footer {
+    background-color: #1e1e1e;
+    padding: 30px 20px;
+    margin-top: 50px;
+    border-top: 2px solid #00bfff;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: #00bfff;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: white;
+    }
+    
 
 
 
