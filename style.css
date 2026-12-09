@@ -1,4 +1,6 @@
 
+/* GENERAL STYLING */
+
 body {
     background-color: #121212;
     color: white;
@@ -7,20 +9,7 @@ body {
     padding: 40px;
 }
 
-h1 {
-    color: #00bfff;
-    font-size: 40px;
-}
-
-h2 {
-    color: #ffffff;
-}
-
-p {
-    color: #cccccc;
-    font-size: 18px;
-    line-height: 1.6;
-}
+/* NAVIGATION BAR */
 
 nav {
     margin-bottom: 40px;
@@ -36,6 +25,8 @@ nav a {
 nav a:hover {
     color: #00bfff;
 }
+
+/* HOME SECTION */
 
 #home {
     padding: 80px 20px;
@@ -65,7 +56,9 @@ nav a:hover {
     text-decoration: none;
     border-radius: 6px;
     font-weight: bold;
-    }
+}
+
+/* ABOUT SECTION */
 
 #about {
     padding: 60px 20px;
@@ -86,6 +79,8 @@ nav a:hover {
     font-size: 18px;
     line-height: 1.8;
 }
+
+/* SKILLS SECTION */
 
 #skills {
     padding: 60px 20px;
@@ -118,8 +113,10 @@ nav a:hover {
 .skill:hover {
     background-color: #00bfff;
     color: #121212;
-    }
-    
+}
+
+/* PROJECTS SECTION */
+
 #projects {
     padding: 60px 20px;
     margin: 40px auto;
@@ -161,7 +158,44 @@ nav a:hover {
 .project-card p {
     color: #cccccc;
     line-height: 1.6;
-    }
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    padding: 60px 20px;
+    margin: 40px auto;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    max-width: 800px;
+}
+
+#contact h2 {
+    color: #00bfff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    color: #cccccc;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#contact a {
+    display: inline-block;
+    background-color: #00bfff;
+    color: #121212;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    background-color: white;
+}
+
 
 
 
