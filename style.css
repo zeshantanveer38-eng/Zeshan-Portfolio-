@@ -237,103 +237,50 @@ header {
 }
 
 .skill-card {
+    width: 100%;
+    font: inherit;
+    text-align: center;
+    cursor: pointer;
     background: var(--card);
     padding: 30px 20px;
     border-radius: 12px;
     border: 1px solid #292943;
     transition: 0.3s;
+    color: white;
 }
-
-.skill-card:hover {
+.skill-card:hover, .skill-card:focus-visible {
     transform: translateY(-7px);
     border-color: var(--primary);
+    outline: none;
 }
-
-.skill-icon {
-    font-size: 35px;
-    margin-bottom: 12px;
-}
-
-.skill-card h3 {
-    color: var(--primary);
-    margin-bottom: 8px;
-}
-
-.skill-card p {
-    color: var(--text);
-}
+.skill-icon { font-size: 35px; margin-bottom: 12px; }
+.skill-card h3 { color: var(--primary); margin-bottom: 8px; }
+.skill-card p { color: var(--text); }
 
 /* =========================
-   PROJECTS
+   SKILL GALLERIES & PROJECTS
 ========================= */
-
-.projects-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    max-width: 900px;
-    margin: auto;
-    text-align: left;
+.skill-gallery {
+    margin: 35px auto 0; padding: 24px; max-width: 900px; text-align: left;
+    background: var(--card); border: 1px solid #292943; border-radius: 12px;
 }
-
-.project-card {
-    overflow: hidden;
-    background: var(--card);
-    border-radius: 12px;
-    border: 1px solid #292943;
-    transition: 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-7px);
-    border-color: var(--primary);
-}
-
-.project-image {
-    display: block;
-    width: 100%;
-    height: 300px;
-    object-fit: contain;
-    background: #0d0d19;
-}
-
-.project-card-content {
-    padding: 22px;
-}
-
-.project-category {
-    display: inline-block;
-    color: var(--primary);
-    border: 1px solid rgba(0, 217, 255, 0.35);
-    border-radius: 30px;
-    padding: 4px 12px;
-    font-size: 12px;
-    margin-bottom: 12px;
-}
-
-.project-card h3 {
-    color: var(--primary);
-    margin-bottom: 10px;
-}
-
-.project-card p {
-    color: var(--text);
-    margin-bottom: 12px;
-}
-
-.project-icon {
-    font-size: 40px;
-    padding: 25px 22px 0;
-}
-
-.project-tag {
-    color: var(--primary);
-    font-size: 13px;
-}
-
-.project-text-card {
-    min-height: 230px;
-}
+.gallery-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px; }
+.gallery-heading h3 { color:var(--primary); font-size:24px; }
+.gallery-close { background:transparent; color:white; border:1px solid #555; border-radius:6px; padding:8px 12px; cursor:pointer; }
+.gallery-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.gallery-item { margin:0; overflow:hidden; background:#090914; border-radius:10px; border:1px solid #292943; }
+.gallery-item img { display:block; width:100%; max-height:520px; object-fit:contain; }
+.gallery-item figcaption { padding:12px; color:var(--text); }
+.gallery-empty { color:var(--text); padding:16px 0; }
+.projects-container { display:grid; grid-template-columns:minmax(0,650px); gap:24px; max-width:650px; margin:auto; text-align:left; }
+.project-card { overflow:hidden; background:var(--card); border-radius:12px; border:1px solid #292943; }
+.project-card-content { padding:22px; }
+.project-category { display:inline-block; color:var(--primary); border:1px solid rgba(0,217,255,.35); border-radius:30px; padding:4px 12px; font-size:12px; margin-bottom:12px; }
+.project-card h3 { color:var(--primary); margin-bottom:10px; }
+.project-card p { color:var(--text); margin-bottom:12px; }
+.project-icon { font-size:40px; padding:25px 22px 0; }
+.project-tag { color:var(--primary); font-size:13px; }
+.project-text-card { min-height:230px; }
 
 /* =========================
    CONTACT
@@ -445,13 +392,8 @@ footer p + p {
         grid-template-columns: 1fr;
     }
 
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
-
-    .project-image {
-        height: 280px;
-    }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .projects-container { grid-template-columns: 1fr; }
 
     .section {
         padding: 65px 20px;
