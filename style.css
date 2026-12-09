@@ -87,5 +87,38 @@ nav a:hover {
     line-height: 1.8;
 }
 
+#skills {
+    padding: 60px 20px;
+    margin: 40px auto;
+}
+
+#skills h2 {
+    color: #00bfff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 25px 40px;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: #00bfff;
+    color: #121212;
+    }
+    
 
 
