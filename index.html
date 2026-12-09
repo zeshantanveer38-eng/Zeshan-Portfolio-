@@ -93,88 +93,29 @@
             </div>
         </section>
 
-        <!-- Skills -->
+        <!-- Skills and Work Galleries -->
         <section id="skills" class="section">
             <h2 class="section-title">My <span>Skills</span></h2>
-
-            <p class="section-description">
-                Creative services and skills I am developing.
-            </p>
-
+            <p class="section-description">Select a category to view the work in that category.</p>
             <div class="skills-container">
-
-                <div class="skill-card">
-                    <div class="skill-icon">🎨</div>
-                    <h3>Poster Design</h3>
-                    <p>Creative and attractive posters.</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">📄</div>
-                    <h3>Flyer Design</h3>
-                    <p>Promotional and informative flyers.</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🖼️</div>
-                    <h3>Thumbnails</h3>
-                    <p>Eye-catching video thumbnails.</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">✨</div>
-                    <h3>Logo Design</h3>
-                    <p>Creative logo concepts and designs.</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🎬</div>
-                    <h3>Video Editing</h3>
-                    <p>Editing and creating engaging videos.</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🤖</div>
-                    <h3>AI Videos</h3>
-                    <p>Creative AI-assisted video content.</p>
-                </div>
-
+                <button class="skill-card" type="button" data-gallery="posters"><div class="skill-icon">🎨</div><h3>Poster Design</h3><p>View my poster designs</p></button>
+                <button class="skill-card" type="button" data-gallery="flyers"><div class="skill-icon">📄</div><h3>Flyer Design</h3><p>View my flyer designs</p></button>
+                <button class="skill-card" type="button" data-gallery="thumbnails"><div class="skill-icon">🖼️</div><h3>Thumbnails</h3><p>View my video thumbnails</p></button>
+                <button class="skill-card" type="button" data-gallery="logos"><div class="skill-icon">✨</div><h3>Logo Design</h3><p>View my logo designs</p></button>
+                <button class="skill-card" type="button" data-gallery="video-editing"><div class="skill-icon">🎬</div><h3>Video Editing</h3><p>View my edited videos</p></button>
+                <button class="skill-card" type="button" data-gallery="ai-videos"><div class="skill-icon">🤖</div><h3>AI Videos</h3><p>View my AI video work</p></button>
+            </div>
+            <div class="skill-gallery" id="skill-gallery" hidden>
+                <div class="gallery-heading"><h3 id="gallery-title">My Work</h3><button type="button" class="gallery-close" id="gallery-close" aria-label="Close gallery">✕</button></div>
+                <div class="gallery-grid" id="gallery-grid"></div>
             </div>
         </section>
 
-        <!-- Projects -->
+        <!-- Projects: web development only -->
         <section id="projects" class="section">
             <h2 class="section-title">My <span>Projects</span></h2>
-            <p class="section-description">A selection of my graphic design work and web development projects.</p>
-
+            <p class="section-description">My web development project.</p>
             <div class="projects-container">
-                <article class="project-card">
-                    <img src="images/summer-sale-poster.webp" alt="Bright summer sale promotional poster offering up to 50 percent off" class="project-image">
-                    <div class="project-card-content">
-                        <span class="project-category">Poster Design</span>
-                        <h3>Summer Sale Poster</h3>
-                        <p>A vibrant promotional poster created for a summer sale campaign.</p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <img src="images/college-admission-flyer.webp" alt="College admission open flyer design" class="project-image">
-                    <div class="project-card-content">
-                        <span class="project-category">Flyer Design</span>
-                        <h3>College Admission Flyer</h3>
-                        <p>An educational admission flyer highlighting college facilities and contact information.</p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <img src="images/youtube-thumbnail.webp" alt="Urdu YouTube thumbnail tutorial design" class="project-image">
-                    <div class="project-card-content">
-                        <span class="project-category">Thumbnail Design</span>
-                        <h3>YouTube Tutorial Thumbnail</h3>
-                        <p>A bold video thumbnail designed to promote a tutorial about creating thumbnails on mobile.</p>
-                    </div>
-                </article>
-
                 <article class="project-card project-text-card">
                     <div class="project-icon">💻</div>
                     <div class="project-card-content">
