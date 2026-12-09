@@ -174,8 +174,9 @@ header {
     object-fit: contain;
     object-position: center;
     border: 0;
-    border-radius: 50%;
-    box-shadow: 0 0 28px rgba(0, 217, 255, 0.18);
+    border-radius: 0;
+    clip-path: circle(41.5% at 50% 44%);
+    filter: drop-shadow(0 0 14px rgba(0, 217, 255, 0.22));
     display: block;
 }
 
