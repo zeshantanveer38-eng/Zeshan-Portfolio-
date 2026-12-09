@@ -67,4 +67,25 @@ nav a:hover {
     font-weight: bold;
     }
 
+#about {
+    padding: 60px 20px;
+    margin: 40px auto;
+    max-width: 800px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+}
+
+#about h2 {
+    color: #00bfff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
 
