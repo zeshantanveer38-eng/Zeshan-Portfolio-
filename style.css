@@ -175,7 +175,8 @@ header {
     object-position: center;
     border: 0;
     border-radius: 0;
-    clip-path: circle(41.5% at 50% 44%);
+    clip-path: circle(41% at 50% 50%);
+    -webkit-clip-path: circle(41% at 50% 50%);
     filter: drop-shadow(0 0 14px rgba(0, 217, 255, 0.22));
     display: block;
 }
