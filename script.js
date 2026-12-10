@@ -99,3 +99,131 @@ document.querySelectorAll("[data-gallery]").forEach((button) => {
     });
 });
 if (galleryClose && galleryPanel) galleryClose.addEventListener("click", () => { galleryPanel.hidden = true; });
+
+
+/* =========================================
+   PROFESSIONAL INTERACTIONS & ACCESSIBILITY
+========================================= */
+(() => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Scroll progress, compact header and back-to-top control.
+    const progress = document.createElement("div");
+    progress.className = "scroll-progress";
+    progress.setAttribute("aria-hidden", "true");
+    document.body.appendChild(progress);
+
+    const backToTop = document.createElement("button");
+    backToTop.className = "back-to-top";
+    backToTop.type = "button";
+    backToTop.innerHTML = "&#8593;";
+    backToTop.setAttribute("aria-label", "Back to top");
+    document.body.appendChild(backToTop);
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    });
+
+    const header = document.querySelector("header");
+    let scrollTicking = false;
+    const updateScrollUI = () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const amount = scrollable > 0 ? window.scrollY / scrollable : 0;
+        progress.style.transform = "scaleX(" + Math.min(1, Math.max(0, amount)) + ")";
+        backToTop.classList.toggle("is-visible", window.scrollY > 420);
+        if (header) header.classList.toggle("is-scrolled", window.scrollY > 12);
+        scrollTicking = false;
+    };
+    window.addEventListener("scroll", () => {
+        if (!scrollTicking) {
+            window.requestAnimationFrame(updateScrollUI);
+            scrollTicking = true;
+        }
+    }, { passive: true });
+    updateScrollUI();
+
+    // Reveal sections and cards as they enter the viewport.
+    if (!reduceMotion && "IntersectionObserver" in window) {
+        document.body.classList.add("reveal-ready");
+        const revealTargets = document.querySelectorAll(
+            ".section-title, .section-description, .about-content, .hero-content, .hero-image, .skills-container, .projects-container, .contact-container, footer"
+        );
+        revealTargets.forEach((element) => {
+            element.classList.add("reveal");
+            if (element.matches(".skills-container, .projects-container, .contact-container")) {
+                element.classList.add("reveal-stagger");
+            }
+        });
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+        revealTargets.forEach((element) => revealObserver.observe(element));
+    }
+
+    // Highlight the navigation link for the section currently in view.
+    const sections = document.querySelectorAll("main section[id]");
+    const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            document.querySelectorAll(".nav-links a").forEach((link) => {
+                const active = link.getAttribute("href") === "#" + entry.target.id;
+                link.classList.toggle("active", active);
+                if (active) link.setAttribute("aria-current", "location");
+                else link.removeAttribute("aria-current");
+            });
+        });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    sections.forEach((section) => sectionObserver.observe(section));
+
+    // Accessible image lightbox for gallery work.
+    const lightbox = document.createElement("div");
+    lightbox.className = "image-lightbox";
+    lightbox.setAttribute("role", "dialog");
+    lightbox.setAttribute("aria-modal", "true");
+    lightbox.setAttribute("aria-label", "Image preview");
+    lightbox.innerHTML = '<button class="lightbox-close" type="button" aria-label="Close image preview">&times;</button><img alt="">';
+    document.body.appendChild(lightbox);
+    const lightboxImage = lightbox.querySelector("img");
+    const lightboxClose = lightbox.querySelector(".lightbox-close");
+    let previousFocus = null;
+
+    const closeLightbox = () => {
+        lightbox.classList.remove("is-open");
+        document.body.classList.remove("lightbox-open");
+        if (previousFocus) previousFocus.focus();
+    };
+    document.getElementById("gallery-grid")?.addEventListener("click", (event) => {
+        const image = event.target.closest("img");
+        if (!image) return;
+        previousFocus = image;
+        lightboxImage.src = image.src;
+        lightboxImage.alt = image.alt || "Portfolio work preview";
+        lightbox.classList.add("is-open");
+        document.body.classList.add("lightbox-open");
+        lightboxClose.focus();
+    });
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox.classList.contains("is-open")) closeLightbox();
+    });
+
+    // Make the gallery close control return focus to its category button.
+    const galleryPanel = document.getElementById("skill-gallery");
+    const galleryCloseButton = document.getElementById("gallery-close");
+    let lastGalleryTrigger = null;
+    document.querySelectorAll("[data-gallery]").forEach((button) => {
+        button.addEventListener("click", () => { lastGalleryTrigger = button; });
+    });
+    if (galleryCloseButton && galleryPanel) {
+        galleryCloseButton.addEventListener("click", () => {
+            if (lastGalleryTrigger) lastGalleryTrigger.focus();
+        });
+    }
+})();
