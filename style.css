@@ -792,3 +792,29 @@ footer { border-top: 1px solid rgba(255,255,255,.06); }
         height: 100%;
     }
 }
+
+
+/* Crop the square canvas of the profile asset to its existing circular photo.
+   The cyan ring is already part of the image, so do not draw another ring. */
+.hero-image::after {
+    display: none !important;
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    border-radius: 0;
+    clip-path: circle(41% at 50% 50%);
+    -webkit-clip-path: circle(41% at 50% 50%);
+}
+
+@media (max-width: 768px) {
+    .profile-pic {
+        width: 100%;
+        height: 100%;
+    }
+}
