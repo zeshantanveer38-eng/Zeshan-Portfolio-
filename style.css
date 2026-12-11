@@ -818,3 +818,31 @@ footer { border-top: 1px solid rgba(255,255,255,.06); }
         height: 100%;
     }
 }
+
+
+/* Hard-mask the entire photo layer to a circle so no square canvas can show. */
+.hero-image {
+    overflow: hidden !important;
+    border-radius: 50%;
+    clip-path: circle(50% at 50% 50%);
+    -webkit-clip-path: circle(50% at 50% 50%);
+    background: transparent !important;
+}
+.hero-image::before,
+.hero-image::after {
+    display: none !important;
+    content: none !important;
+}
+.profile-pic {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    clip-path: circle(41% at 50% 50%) !important;
+    -webkit-clip-path: circle(41% at 50% 50%) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
