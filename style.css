@@ -725,3 +725,38 @@ footer { border-top: 1px solid rgba(255,255,255,.06); }
         transform: none !important;
     }
 }
+
+
+/* =========================
+   HERO PHOTO ALIGNMENT FIX
+   Keeps the existing dark/cyan design
+========================= */
+.hero-image {
+    width: 350px;
+    height: 350px;
+    flex: 0 0 350px;
+}
+
+.profile-pic {
+    width: 82%;
+    height: 82%;
+    max-width: none;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 50%;
+    clip-path: none;
+    -webkit-clip-path: none;
+}
+
+@media (max-width: 768px) {
+    .hero-image {
+        width: 260px;
+        height: 260px;
+        flex-basis: 260px;
+    }
+
+    .profile-pic {
+        width: 82%;
+        height: 82%;
+    }
+}
